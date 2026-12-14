@@ -18,6 +18,20 @@ verificação e revisão humana, não conclusão.
 
 A numeração segue o catálogo de tipologias do projeto; as que não aparecem aqui ainda não têm detecção.
 
+## Funil municipal: Ceará e Rio Grande do Sul
+
+Na Aceleração do AI4Good o projeto passou a seguir a compra municipal de ponta a ponta. Ele cruza a base
+do tribunal de contas do estado (SIM, no TCE-CE, e LicitaCon, no TCE-RS) com o PNCP e lê o edital e os
+anexos dos processos que chegam à última etapa. Hoje cobre as compras de 2025 dos municípios do Ceará e
+do Rio Grande do Sul.
+
+O site mostra o funil e um processo seguido nó a nó, além da lista de casos com o veredito da revisão
+jurídica: <https://caiocastro1.github.io/ai4good/>. É uma versão revisada. Não traz trechos dos
+documentos, os fornecedores aparecem anonimizados e nenhum caso é publicado como conclusão.
+
+No Ceará, a revisão jurídica cobriu os 87 casos da primeira rodada. Os casos novos do Ceará e os 83 do
+Rio Grande do Sul ainda não passaram por ela. O código do funil ainda não está neste repositório.
+
 O repositório traz código e método. Dados brutos, tabelas casadas e resultados são gerados
 localmente em `data/` e não entram no git.
 
